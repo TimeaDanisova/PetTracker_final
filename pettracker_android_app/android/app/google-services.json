@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "101658039530",
+    "project_id": "pettracker-72295",
+    "storage_bucket": "pettracker-72295.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:101658039530:android:8d842ad0c900470dbdb393",
+        "android_client_info": {
+          "package_name": "com.pettracker.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": ""
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:101658039530:android:01941094ee5da7c9bdb393",
+        "android_client_info": {
+          "package_name": "com.pettracker.pettracker_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": ""
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
